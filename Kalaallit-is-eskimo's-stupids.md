@@ -1,0 +1,1 @@
+Stupid peoples inside world sorry outside
